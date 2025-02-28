@@ -15,6 +15,7 @@ with pikepdf.open(fn, allow_overwriting_input=True) as pdf:
         meta["pdf:Producer"] = f"py-pdf/fpdf{FPDF_VERSION}"
         meta["xmp:CreatorTool"] = __file__
         meta["xmp:CreateDate"] = datetime.now().isoformat()
+        # specify that this file shall be a PDFA Document with Conformance to -2B
         meta["pdfaid:part"] = "2"
         meta["pdfaid:conformance"] = "B"
     pdf.save()
