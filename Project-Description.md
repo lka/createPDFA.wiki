@@ -2,7 +2,7 @@
 [Metadata needed for PDFA](https://github.com/pikepdf/pikepdf/blob/main/src/pikepdf/models/metadata.py)
 
 
-``python
+````python
 with pikepdf.open(fn, allow_overwriting_input=True) as pdf:
     with pdf.open_metadata(set_pikepdf_as_editor=False) as meta:
         meta["dc:title"] = "Tutorial 7"
@@ -18,4 +18,4 @@ with pikepdf.open(fn, allow_overwriting_input=True) as pdf:
         meta["pdfaid:part"] = "2"
         meta["pdfaid:conformance"] = "B"
     pdf.save()
-``
+````
